@@ -31,7 +31,7 @@ thiserror = "2"
 chrono = { version = "0.4", default-features = false, features = ["std", "serde", "now"] }
 roaring = "0.12"
 quick-xml = "0.42"
-walkdir = "2"
+walkdir = "3"
 rayon = "1"
 sha2 = "0.11"
 md-5 = "0.11"
@@ -52,14 +52,14 @@ open = "5"
 # Booru lookups over HTTPS. rustls with the RustCrypto provider, so no C or assembly crypto
 # (ring, aws-lc) is built; Mozilla's root certificates come from webpki-roots.
 ureq = { version = "3", default-features = false, features = ["rustls-no-provider", "rustls-webpki-roots", "gzip"] }
-rustls-rustcrypto = "0.0.2-alpha"
+rustls-rustcrypto = "0.1.0-pre.0"
 # Windows needs a COM threading model; apartment-threaded is trash's default and suits a GUI.
 trash = { version = "5", default-features = false, features = ["coinit_apartmentthreaded"] }
 # File watching: inotify on Linux (FFI declarations only, no C is compiled).
-notify = { version = "8", default-features = false }
-egui = { version = "0.37", default-features = false }
-eframe = { version = "0.37", default-features = false, features = ["wgpu", "x11", "wayland"] }
-rfd = { version = "0.17", default-features = false, features = ["xdg-portal", "pollster"] }
+notify = { version = "9", default-features = false }
+egui = { version = "0.38", default-features = false }
+eframe = { version = "0.38", default-features = false, features = ["wgpu", "x11", "wayland"] }
+rfd = { version = "0.18", default-features = false, features = ["xdg-portal", "pollster"] }
 
 [workspace.lints.rust]
 unsafe_code = "forbid"
